@@ -163,6 +163,47 @@ projects:
         alt: Portfolio Main Page
         caption: The list of projects on the portfolio's main page.
 
+  - id: meeting-lab
+    title: Meeting Lab
+    summary: A research demo that replays fully synthetic meetings to show what each level of AI involvement adds, from a plain recording through live transcription, note-taking and a private copilot to an AI facilitator and parallel rooms coordinated by AI.
+    tags: [web, interactive, audio, AI experiment, experiment, simulation, LLM, machine learning]
+    status: complete
+    featured: false
+    draft: false
+    added: 2026-11-28
+    updated: 2026-11-28
+    notice: Desktop Recommended
+    description: |
+      In the months leading up to this project, I had gone through the process of setting up the most commonly used connectors/MCPs with my AI agents for the tools that I regularly work with.  I have come to find that MCPs are incredibly powerful at providing your agent the context that it needs to vastly improve the relevance of its output and the consistency with which it stays aligned with my wishes.  I found that a significant amount of the "hallucinations" the AI experienced in the past was caused by a lack of information, resulting in it making wrong (but sincere) assumptions.  I think of it like having an extremely proficient engineer join my team, but instead of providing them access to any of the documentation, ticketing information, chats, or meetings, only sending them a copy of the source code.  How in the world would we expect them to succeed?  Well, common connectors to Confluence, GitHub, and Slack solve most of those, but one that seems commonly forgotten is meetings.
+
+      I began to consider the types of benefits a team would gain if they began implementing AI techniques into their regular meetings.  At the time of writing, tools like Discord and Microsoft Teams do not provide an official MCP server that I could find, though there are some third-party services available.  These services range in complexity, and I wanted to explore what might be the best balance for different types of teams and different scenarios.
+
+      This experiment consists of a handful of different AI and software technologies working in harmony to bring meetings and AI-assisted development to the next level.  Tools such as Qwen TTS (for mocking voices during a meeting), OpenAI Whisper (for live transcription), pyannote (for speaker identification), Claude models (for agentic work and coding), and GPT models (for project orchestration) were brought together for this project.  Using them, nine different levels of meeting advancement were explored, from simple meeting recording to advanced agent-led multithreaded discussions.  The results of each experiment, along with demos walking through the experiments and the statistics collected during them, are available on the [Meeting Lab demo page](https://pcowhill.github.io/meeting-lab/).
+
+      Overall, I think this experiment was a success.  I got to play around with a handful of local AI models that were unfamiliar to me, and I have now explored some potential directions that additional AI integration can go in.
+    thumbnail:
+      src: project-assets/meeting-lab/thumbnail.png
+      alt: The Meeting Intelligence Ladder on the Meeting Lab home page, nine colored steps from Recording and Transcription up to AI participant, AI facilitator and Multithreaded meetings
+    screenshots:
+      - src: project-assets/meeting-lab/design-review-notes.png
+        alt: The Design review demo at level 4, General note-taking, with a live transcript showing voice-matched speaker labels beside a list of action items with owners, due dates and evidence links
+        caption: Level 4 in the Design review demo, where a live transcript with speaker identification feeds decisions and action items.
+      - src: project-assets/meeting-lab/requirements-copilot.png
+        alt: The Requirements discovery demo at level 6, with a private copilot panel that only the analyst sees, suggesting questions and flagging a conflict between the brief and a finance policy document
+        caption: Level 6, a private copilot that whispers questions, gaps and document conflicts to one participant.
+      - src: project-assets/meeting-lab/hidden-info-compare.png
+        alt: The Hidden information working group comparison of three meetings run with an AI observer, AI participant and AI facilitator, with an outcomes table of turns, key facts surfaced, decisions and decision quality
+        caption: The same meeting run three times with an AI observer, participant and facilitator, compared side by side.
+      - src: project-assets/meeting-lab/parallel-workshop.png
+        alt: The Parallel design workshop at level 9, with Product, Frontend and Backend rooms on a shared clock, a lane chart of messages routed through the AI coordinator, room notes and the coordinator's consolidated view
+        caption: Level 9, three rooms working in parallel while an AI coordinator routes questions and decisions between them.
+    links:
+      - label: Visit Meeting Lab
+        url: https://pcowhill.github.io/meeting-lab/
+        primary: true
+      - label: Visit GitHub Repo
+        url: https://github.com/pcowhill/meeting-lab
+
   - id: onefile-studio
     title: OneFile Studio
     summary: A browser-based, no-code editor for building interactive slide presentations and scrolling webpages that export as one self-contained HTML file you can share, open offline and re-open to keep editing.
