@@ -172,7 +172,6 @@ projects:
     draft: false
     added: 2026-11-28
     updated: 2026-11-28
-    notice: Desktop Recommended
     description: |
       In the months leading up to this project, I had gone through the process of setting up the most commonly used connectors/MCPs with my AI agents for the tools that I regularly work with.  I have come to find that MCPs are incredibly powerful at providing your agent the context that it needs to vastly improve the relevance of its output and the consistency with which it stays aligned with my wishes.  I found that a significant amount of the "hallucinations" the AI experienced in the past was caused by a lack of information, resulting in it making wrong (but sincere) assumptions.  I think of it like having an extremely proficient engineer join my team, but instead of providing them access to any of the documentation, ticketing information, chats, or meetings, only sending them a copy of the source code.  How in the world would we expect them to succeed?  Well, common connectors to Confluence, GitHub, and Slack solve most of those, but one that seems commonly forgotten is meetings.
 
