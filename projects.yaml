@@ -163,6 +163,40 @@ projects:
         alt: Portfolio Main Page
         caption: The list of projects on the portfolio's main page.
 
+  - id: pdf-toolbox
+    title: PDF Toolbox
+    summary: A private PDF editor that runs entirely in the browser, for merging, reordering and splitting pages, annotating, signing, filling forms and redacting, with files processed locally and never uploaded.
+    tags: [web, tool, editor, interactive, pdf, privacy, offline]
+    status: complete
+    featured: false
+    draft: false
+    added: 2026-12-18
+    updated: 2026-12-18
+    description: |
+      This PDF Toolbox was heavily inspired by the PDFgear tool.  I find it to be incredibly helpful, and it is one of my most commonly used applications when I need to work with PDFs.  However, it is only available to me on the computers I have installed it on, and friends and family who ask me to help them edit PDFs on their computers often do not have it, or any other decent PDF editing app, on their devices.  So, I decided to make the PDF Toolbox, which makes some very simple, yet incredibly powerful, PDF editing capabilities accessible on any computer with an internet connection.  This has already saved me so much time and frustration on many occasions.  Gone are the days of fighting with Adobe Acrobat Reader or built-in browser PDF tools that only contain a limited subset of features.  Feel free to give it a try yourself!
+    thumbnail:
+      src: project-assets/pdf-toolbox/thumbnail.png
+      alt: The PDF Toolbox page editor showing a sample season report with a highlighted sentence, a circled chart value, an arrow and note reading Record year for tomatoes, and a selected APPROVED stamp with its properties panel
+    screenshots:
+      - src: project-assets/pdf-toolbox/organize-pages.png
+        alt: Organize mode with six pages from three PDFs shown as thumbnails, two appendix pages selected, and the Export PDF menu open with options to export selected pages, split into several PDFs, convert pages to images, extract text and images, and reduce file size
+        caption: Merging three PDFs in Organize mode, with export, split and conversion options for the selected pages.
+      - src: project-assets/pdf-toolbox/form-filling.png
+        alt: A sample volunteer sign-up form with its text fields, checkboxes, radio buttons, drop-down and notes filled in on the page, mirrored in the Form panel with an option to flatten fields on export
+        caption: Filling an existing PDF form directly on the page or from the Form panel.
+      - src: project-assets/pdf-toolbox/signature.png
+        alt: The Add signature dialog with Draw, Type and Upload image tabs, an ink colour picker and a hand-drawn signature on the drawing pad
+        caption: Drawing a signature to place on the page, which can also be typed or uploaded as an image.
+      - src: project-assets/pdf-toolbox/redaction.png
+        alt: Redaction marks over the phone numbers and email addresses of three volunteer coordinators, with the Properties panel explaining that marked pages are converted to images so the original content is removed on export
+        caption: Secure redaction, which permanently removes the marked content when the PDF is exported.
+    links:
+      - label: Visit PDF Toolbox
+        url: https://pcowhill.github.io/offline-toolbox/
+        primary: true
+      - label: Visit GitHub Repo
+        url: https://github.com/pcowhill/offline-toolbox
+
   - id: meeting-lab
     title: Meeting Lab
     summary: A research demo that replays fully synthetic meetings to show what each level of AI involvement adds, from a plain recording through live transcription, note-taking and a private copilot to an AI facilitator and parallel rooms coordinated by AI.
