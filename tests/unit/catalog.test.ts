@@ -110,6 +110,17 @@ describe('homepage selection', () => {
     expect(featured.map((p) => p.id)).toEqual(['only']);
     expect(recent).toEqual([]);
   });
+  it('shows at most three recent projects, most recent first', () => {
+    const projects = [
+      project('a', { updated: '2026-01-01' }, 0),
+      project('b', { updated: '2026-05-01' }, 1),
+      project('c', { updated: '2026-03-01' }, 2),
+      project('d', { added: '2026-04-01' }, 3),
+      project('e', { updated: '2026-02-01' }, 4),
+    ];
+    const { recent } = selectHomepage(projects);
+    expect(recent.map((p) => p.id)).toEqual(['b', 'd', 'c']);
+  });
   it('is empty with zero projects', () => {
     expect(selectHomepage([])).toEqual({ featured: [], recent: [] });
   });

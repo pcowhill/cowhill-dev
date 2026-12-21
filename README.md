@@ -102,8 +102,9 @@ status filter) **but are never highlighted on the homepage**, even with
 - `featured: true` puts a project in the homepage Featured section. Up to
   three are shown, in the order they appear in `projects.yaml`. Move a record
   up or down to change the order (the editor has ↑ / ↓ buttons).
-- The homepage "Recently updated" section shows dated, non-archived projects
-  that are not already featured. Sections without content are hidden.
+- The homepage "Recently updated" section shows up to three dated,
+  non-archived projects that are not already featured, most recent first.
+  Sections without content are hidden.
 - `draft: true` removes a project from the website entirely (pages, search
   data, sitemap, metadata). New records created in the editor start as drafts.
 - `added` is the date the project joined this catalog; `updated` is the date

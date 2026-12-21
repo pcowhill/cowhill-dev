@@ -159,7 +159,7 @@ export interface HomepageSelection {
  * flagged featured; drafts never reach this function. Recent entries exclude
  * anything already featured and require a date.
  */
-export function selectHomepage(published: Project[], limits = { featured: 3, recent: 4 }): HomepageSelection {
+export function selectHomepage(published: Project[], limits = { featured: 3, recent: 3 }): HomepageSelection {
   const eligible = published.filter((p) => p.status !== 'archived');
   const featured = eligible.filter((p) => p.featured).slice(0, limits.featured);
   const featuredIds = new Set(featured.map((p) => p.id));
